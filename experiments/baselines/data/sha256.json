@@ -1,0 +1,12 @@
+{
+  "primary_contrasts.csv": "a3668fb08893e3d89ad40356feaa16af25fa3fa83e9650863dc256f6a98bf287",
+  "primary_means.csv": "6c5989e592d74db844e78019db3ad823ac1b9cc27c1f193a0c25fdc319eb2bdc",
+  "primary_outcomes.csv": "13dec1d1b745b69317631ef4baae133a906661052ab4cf7e1b96be8407da0e20",
+  "receiver_coverage.csv": "aac0741a6b9278344922fac5e98e220e2588df1aa86743b4f527b560f612a62c",
+  "receiver_fits.csv": "7f92ef32d078789709bf768d736f47fb8cf92c8d8fbfaaf626ced232a0dc1665",
+  "short_outcomes.csv": "41e8b4ecf83220d13ce44392aad8625e7975123577ec4d684a2f367299c1593a",
+  "short_sources.csv": "3fe6caf7c8007a1d7ed2dea3c29065aee2fcb4d3bdd807fe48a76673db6a711b",
+  "short_table.csv": "ef390f976d2fd3a04475a37af8aec45c056781cdfe6e9761c1fa7e706ec38406",
+  "source_examples.csv": "ecc6a9bf0c7d20fb28ab0f488e5eb43087b44dc277ad028061acb197ea69b880",
+  "validation_scores.csv": "bbef2fbaddf20a1474156072c297459f503ac38c330ac87f2a462306f11f5a21"
+}

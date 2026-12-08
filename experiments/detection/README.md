@@ -1,0 +1,7 @@
+# Native change-detection diagnostic
+
+Run `python experiments/detection/verify.py` from the repository root. Python and NumPy suffice. The script recomputes the six rows in the paper’s native change-detection table, including the three fitted FOTBCD detectors at 0.035 bits per pixel.
+
+The six named CSV files in `data/` report sums within the independent spatial units for the six comparisons. Each row gives the stratum, numeric unit identifier, method, number of scenes, confusion counts, boundary match counts, scored and transmitted pixel counts, serialized lengths and byte caps. Unit numbers preserve the order of the original resampling units. `data/expected.json` identifies the fitted checkpoint by SHA-256, probability threshold, reference method, and expected statistics. The FOTBCD seed-11 records at 0.018 bpp also cover the slack-only, full-preview selector and identity controls. The published numbers are pooled micro-F1 and boundary F1. For each fitted detector, 10,000 paired spatial bootstrap draws yield the interval for the F1 difference. FOTBCD resamples 2 km blocks within departments, S2Looking resamples pairs, and OSCD resamples held-out cities. Differences are printed in percentage points.
+
+This entry starts from the sufficient counts per resampling unit. Running detector inference or training requires the corresponding checkpoints and rasters. The registration codec and its image replay are provided separately at the repository root.

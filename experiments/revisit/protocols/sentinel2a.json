@@ -1,0 +1,16 @@
+{
+  "design": "Independent 10 m same-orbit companion to the commercial-constellation event panel. Site centers, filters, ordering and outcomes fixed before local image evaluation. No fitting or optimization on these sites.",
+  "catalog": "https://earth-search.aws.element84.com/v1",
+  "collection": "sentinel-2-l2a",
+  "period": "2024-07-01T00:00:00Z/2024-08-31T23:59:59Z",
+  "site_centers_lon_lat": {
+    "Davis": [-121.75,38.53], "Imperial": [-115.55,32.92], "Lethbridge": [-112.51,49.68], "RedRiver": [-97.30,47.06],
+    "Beauce": [1.54,48.17], "PoValley": [10.10,44.83], "Ebro": [-0.46,41.51], "Flevoland": [5.56,52.45],
+    "Harran": [39.07,36.87], "Punjab": [75.35,30.63], "NileDelta": [30.97,30.72], "Pampas": [-60.62,-34.11],
+    "Riverina": [146.12,-34.38], "Canterbury": [171.93,-43.73], "FreeState": [26.40,-28.04], "Kanto": [139.67,36.13]
+  },
+  "selection": "Each prespecified center supplies at most one 512 x 512 RGB window. Search Sentinel-2A only, same MGRS tile and same relative orbit on both dates, elapsed 8 to 20 calendar days inclusive; tile cloud metadata <=20% on each date. Rank eligible acquisition pairs by SHA256('native-contrast-optical-orbit-v1/'+site+'/'+old_id+'/'+new_id). Try up to 24 pairs per center. Require tile-mean incidence zenith <=10 degrees on each of the red, green and blue bands on both dates and equal north-up 10 m visual grids. Accept first pair with at least 98% of local SCL pixels in classes 4,5,6,7 per date and positive raster-mask support for at least 99.5% of the RGB window on each date. No selection on ties, texture, geometric response or choice of baseline.",
+  "receiver": "Exact same frozen bank, coded and full-budget receivers and fixed injected affine fields as protocol.json. Samples taken from provider Level-2A TCI RGB. Use same metric definitions including eight-tie eligibility, 589-byte cap, native and injected transfer errors; take paired bootstrap over sites (10000 draws, seed 30871). Analyze this sensor separately from Maxar.",
+  "angle_scope": "Granule-mean viewing incidence for each visible band, not a per-pixel measurement.",
+  "license": "Contains modified Copernicus Sentinel data (2024)."
+}

@@ -1,0 +1,642 @@
+{
+  "cohort": "maxar",
+  "size_px": 512,
+  "cap_bpp": 0.018,
+  "source": "Maxar Open Data Program",
+  "study_manifest_sha256": "75a2f9616ae4bf362b204d2a517f8ce50dcc977626c5ec08f4791e58915c8de6",
+  "events": [
+    {
+      "event": "yellowstone-flooding22",
+      "phase": "initial",
+      "dates": [
+        {
+          "item": "https://maxar-opendata.s3.amazonaws.com/events/yellowstone-flooding22/ard/12/120000022310/2022-06-15/10300100D4769200.json",
+          "visual": "https://maxar-opendata.s3.amazonaws.com/events/yellowstone-flooding22/ard/12/120000022310/2022-06-15/10300100D4769200-visual.tif",
+          "catalog_id": "10300100D4769200",
+          "time": "2022-06-15 18:28:33Z",
+          "platform": "WV02",
+          "off_nadir": 11.9,
+          "cloud_percent": 2,
+          "gsd": 0.48,
+          "epsg": 32612,
+          "grid": "MXRA-Z12-120000022310",
+          "transform": [
+            0.30517578125,
+            0.0,
+            529843.75,
+            0.0,
+            -0.30517578125,
+            4980156.25,
+            0.0,
+            0.0,
+            1.0
+          ],
+          "shape": [
+            17408,
+            17408
+          ]
+        },
+        {
+          "item": "https://maxar-opendata.s3.amazonaws.com/events/yellowstone-flooding22/ard/12/120000022310/2022-06-18/10300100D51B8C00.json",
+          "visual": "https://maxar-opendata.s3.amazonaws.com/events/yellowstone-flooding22/ard/12/120000022310/2022-06-18/10300100D51B8C00-visual.tif",
+          "catalog_id": "10300100D51B8C00",
+          "time": "2022-06-18 18:18:23Z",
+          "platform": "WV02",
+          "off_nadir": 14.1,
+          "cloud_percent": 0,
+          "gsd": 0.49,
+          "epsg": 32612,
+          "grid": "MXRA-Z12-120000022310",
+          "transform": [
+            0.30517578125,
+            0.0,
+            529843.75,
+            0.0,
+            -0.30517578125,
+            4980156.25,
+            0.0,
+            0.0,
+            1.0
+          ],
+          "shape": [
+            17408,
+            17408
+          ]
+        }
+      ],
+      "windows": [
+        {
+          "scene": "yellowstone-flooding22_2048_14336",
+          "x": 2048,
+          "y": 14336,
+          "valid": [
+            1.0,
+            1.0
+          ],
+          "ties": 0,
+          "status": "response_only_fewer_than_eight_ties",
+          "old": {
+            "png_sha256": "968bf0e0bcbc23a883645279ff4786ab69cfc268b93b1f70646df038326fcf37",
+            "rgb_sha256": "360b30eb199d64908e5e87ee32554fe8c85ecca9be4000ce0de3f032d4456328"
+          },
+          "new": {
+            "png_sha256": "e640810bc5863cf51306ab465f40fc82782ff74067d7942455bfa01489e25b35",
+            "rgb_sha256": "c27867eea0adfd9ff784142e7aedd7335d0dd79c74cc450150bce258c19d6b8a"
+          }
+        },
+        {
+          "scene": "yellowstone-flooding22_0_4096",
+          "x": 0,
+          "y": 4096,
+          "valid": [
+            1.0,
+            1.0
+          ],
+          "ties": 0,
+          "status": "response_only_fewer_than_eight_ties",
+          "old": {
+            "png_sha256": "831ad2053c6f91683791a630387ac7b6aec4e6dd779f525433d8bc146cc90d2f",
+            "rgb_sha256": "1f503f89330ff7485d47d569505a0037045261bcc482023508e2ab189658559b"
+          },
+          "new": {
+            "png_sha256": "ae343442fd0c325c2bde07345c3fde228126bfc8030e432f4b361538307ecb40",
+            "rgb_sha256": "3b2b309650e8e5bc0706a9c5bd277b4daf57f6b7159601231e73a92651ca6b28"
+          }
+        },
+        {
+          "scene": "yellowstone-flooding22_2048_5120",
+          "x": 2048,
+          "y": 5120,
+          "valid": [
+            1.0,
+            1.0
+          ],
+          "ties": 0,
+          "status": "response_only_fewer_than_eight_ties",
+          "old": {
+            "png_sha256": "f00f723a576587daa70691a4832a8058420b424eee99a7b9be41212a88266ff4",
+            "rgb_sha256": "f1a58fef92e771e744301ade6a2c010952be880a7cfa376be1845123dec2d436"
+          },
+          "new": {
+            "png_sha256": "8e409423b15d0ffe0d22ecd027a00ae3a6935e8cdcbdd8cfec2a4d5d3adfb2fc",
+            "rgb_sha256": "b8fa2d0d8bbe71031176660a67b8c5c04fd2a7f7287ef6192b6a620efbf43256"
+          }
+        },
+        {
+          "scene": "yellowstone-flooding22_1024_3072",
+          "x": 1024,
+          "y": 3072,
+          "valid": [
+            1.0,
+            1.0
+          ],
+          "ties": 0,
+          "status": "response_only_fewer_than_eight_ties",
+          "old": {
+            "png_sha256": "d4b604ef232de3b78988f77079630ea22c1c3ce32f1a56b11e2bd48b02c7e4b2",
+            "rgb_sha256": "50b8d48f255f038d64bfd2079d02885317c63de047cfe940e46a38a8147ff445"
+          },
+          "new": {
+            "png_sha256": "28639025436d546203ab735c54c1cfc9298432241c0c986ef1cc27de2b595229",
+            "rgb_sha256": "cdda13febbb5d7f992ddc35bbae6d09c8842b6c2884d9786fcb6ea0801b5ab15"
+          }
+        }
+      ]
+    },
+    {
+      "event": "WildFires-LosAngeles-Jan-2025",
+      "phase": "metadata_extension",
+      "dates": [
+        {
+          "item": "https://maxar-opendata.s3.amazonaws.com/events/WildFires-LosAngeles-Jan-2025/ard/11/031311103300/2025-01-08/104001009C64B300.json",
+          "visual": "https://maxar-opendata.s3.amazonaws.com/events/WildFires-LosAngeles-Jan-2025/ard/11/031311103300/2025-01-08/104001009C64B300-visual.tif",
+          "catalog_id": "104001009C64B300",
+          "time": "2025-01-08 18:41:37Z",
+          "platform": "WV03",
+          "off_nadir": 14.3,
+          "cloud_percent": 0,
+          "gsd": 0.33,
+          "epsg": 32611,
+          "grid": "MXRA-Z11-031311103300",
+          "transform": [
+            0.30517578125,
+            0.0,
+            399843.75,
+            0.0,
+            -0.30517578125,
+            3780156.25,
+            0.0,
+            0.0,
+            1.0
+          ],
+          "shape": [
+            17408,
+            17408
+          ]
+        },
+        {
+          "item": "https://maxar-opendata.s3.amazonaws.com/events/WildFires-LosAngeles-Jan-2025/ard/11/031311103300/2025-01-14/10400100A07CE400.json",
+          "visual": "https://maxar-opendata.s3.amazonaws.com/events/WildFires-LosAngeles-Jan-2025/ard/11/031311103300/2025-01-14/10400100A07CE400-visual.tif",
+          "catalog_id": "10400100A07CE400",
+          "time": "2025-01-14 18:37:04Z",
+          "platform": "WV03",
+          "off_nadir": 8.9,
+          "cloud_percent": 0,
+          "gsd": 0.32,
+          "epsg": 32611,
+          "grid": "MXRA-Z11-031311103300",
+          "transform": [
+            0.30517578125,
+            0.0,
+            399843.75,
+            0.0,
+            -0.30517578125,
+            3780156.25,
+            0.0,
+            0.0,
+            1.0
+          ],
+          "shape": [
+            17408,
+            17408
+          ]
+        }
+      ],
+      "windows": [
+        {
+          "scene": "WildFires-LosAngeles-Jan-2025_3072_7168",
+          "x": 3072,
+          "y": 7168,
+          "valid": [
+            1.0,
+            1.0
+          ],
+          "ties": 44,
+          "status": "native_and_response",
+          "old": {
+            "png_sha256": "14dbed66c54e71469b2e5f427de586e428cfa523bb8f7fee87524a450140c1d9",
+            "rgb_sha256": "f19736dbc81e5b9a8d432e7896fef81d18ac7488874da5264abae9e9f3306f91"
+          },
+          "new": {
+            "png_sha256": "493606a21543ba37c2ee40982ab4675824c3f7c3cf679abbad313efe4a3432b9",
+            "rgb_sha256": "79988dc2ba697f41d41565e7c7ead6845b60b60ac2a202ac649db0f29662d311"
+          }
+        },
+        {
+          "scene": "WildFires-LosAngeles-Jan-2025_9216_7168",
+          "x": 9216,
+          "y": 7168,
+          "valid": [
+            1.0,
+            1.0
+          ],
+          "ties": 99,
+          "status": "native_and_response",
+          "old": {
+            "png_sha256": "5071390f3e5868ab2d36dd50363139f48f615f4d73eac61d773a2d92ff26ef91",
+            "rgb_sha256": "8b6ffe7113b1b83b9201be6c5f2c78059978b3811d211470b96f13aaec10b974"
+          },
+          "new": {
+            "png_sha256": "082fe23e6337990c81c3105165065d0ef9c4e720d72a379a4dc3bae2821af668",
+            "rgb_sha256": "1c89eea4852056a7aa79375be5d9c2cd0d82ce039c9d6904661160225838a76a"
+          }
+        },
+        {
+          "scene": "WildFires-LosAngeles-Jan-2025_6144_1024",
+          "x": 6144,
+          "y": 1024,
+          "valid": [
+            1.0,
+            1.0
+          ],
+          "ties": 50,
+          "status": "native_and_response",
+          "old": {
+            "png_sha256": "a220f13dd2f5cdb3fa680edc36ca8abbc508d9cd43b5169f11d66d945efd7992",
+            "rgb_sha256": "de23f70ed69a57bd1c96247f8857fdcf94d4dc6eb7a27489ed9cb62b5a5151bb"
+          },
+          "new": {
+            "png_sha256": "aa1136c10f8ebce35e7ab36b20effefa5e02619e8a47fdb33624e2a67e440a05",
+            "rgb_sha256": "f0a7674e22a9def2adc5c256674ba37a85cc8e969e0b39f51e503e0d8eb0d022"
+          }
+        },
+        {
+          "scene": "WildFires-LosAngeles-Jan-2025_7168_7168",
+          "x": 7168,
+          "y": 7168,
+          "valid": [
+            1.0,
+            1.0
+          ],
+          "ties": 104,
+          "status": "native_and_response",
+          "old": {
+            "png_sha256": "5291feb40f0ebd352b5d0fb6c05712e50279cbc70e8c4f5ccf9d5d93ce789d22",
+            "rgb_sha256": "244a8e67920d8fa730445e46e73d92627d8bb4dbb1cf4d7e57a9bd2b74ef9195"
+          },
+          "new": {
+            "png_sha256": "9edad963e8dc65db05aa0f5051243f839539ab717a0903383d53bc361f8d2aaa",
+            "rgb_sha256": "3aa43fa594170641df47968ff8dfaebc6a924b9196e651dcdef2b9f057af4f01"
+          }
+        }
+      ]
+    },
+    {
+      "event": "Hurricane-Melissa-Oct-2025",
+      "phase": "metadata_extension",
+      "dates": [
+        {
+          "item": "https://maxar-opendata.s3.amazonaws.com/events/Hurricane-Melissa-Oct-2025/ard/18/033113231211/2023-10-15/104001008DAD2900.json",
+          "visual": "https://maxar-opendata.s3.amazonaws.com/events/Hurricane-Melissa-Oct-2025/ard/18/033113231211/2023-10-15/104001008DAD2900-visual.tif",
+          "catalog_id": "104001008DAD2900",
+          "time": "2023-10-15 15:41:30Z",
+          "platform": "WV03",
+          "off_nadir": 13.3,
+          "cloud_percent": 0,
+          "gsd": 0.32,
+          "epsg": 32618,
+          "grid": "MXRA-Z18-033113231211",
+          "transform": [
+            0.30517578125,
+            0.0,
+            314843.75,
+            0.0,
+            -0.30517578125,
+            1980156.25,
+            0.0,
+            0.0,
+            1.0
+          ],
+          "shape": [
+            17408,
+            17408
+          ]
+        },
+        {
+          "item": "https://maxar-opendata.s3.amazonaws.com/events/Hurricane-Melissa-Oct-2025/ard/18/033113231211/2023-11-03/104001008C6E8B00.json",
+          "visual": "https://maxar-opendata.s3.amazonaws.com/events/Hurricane-Melissa-Oct-2025/ard/18/033113231211/2023-11-03/104001008C6E8B00-visual.tif",
+          "catalog_id": "104001008C6E8B00",
+          "time": "2023-11-03 15:39:50Z",
+          "platform": "WV03",
+          "off_nadir": 10.5,
+          "cloud_percent": 0,
+          "gsd": 0.32,
+          "epsg": 32618,
+          "grid": "MXRA-Z18-033113231211",
+          "transform": [
+            0.30517578125,
+            0.0,
+            314843.75,
+            0.0,
+            -0.30517578125,
+            1980156.25,
+            0.0,
+            0.0,
+            1.0
+          ],
+          "shape": [
+            17408,
+            17408
+          ]
+        }
+      ],
+      "windows": [
+        {
+          "scene": "Hurricane-Melissa-Oct-2025_0_2048",
+          "x": 0,
+          "y": 2048,
+          "valid": [
+            1.0,
+            1.0
+          ],
+          "ties": 0,
+          "status": "response_only_fewer_than_eight_ties",
+          "old": {
+            "png_sha256": "dd5873b0187e79cd3c042662251385bc8a7bf81e4e492c43112d5e65f9838429",
+            "rgb_sha256": "4156beaa5501cf6bb5c2eea61eb472b2d241d497a4afbff1458fc703427b585e"
+          },
+          "new": {
+            "png_sha256": "519482bb372896ff9ba0310ddb0d27377290491f42a3d24dabb94aafd84686f8",
+            "rgb_sha256": "ed66fc1f2f6920aa012c61f5ddff7135805e8e3040cc5a6a2d164de8d4406c2e"
+          }
+        },
+        {
+          "scene": "Hurricane-Melissa-Oct-2025_0_3072",
+          "x": 0,
+          "y": 3072,
+          "valid": [
+            1.0,
+            1.0
+          ],
+          "ties": 0,
+          "status": "response_only_fewer_than_eight_ties",
+          "old": {
+            "png_sha256": "05689d33ccbbb197e6078464a995a5e0e7ca720b9293a1314b12600b81c192ad",
+            "rgb_sha256": "f4123b3e1fe9c195a0ab70f12731653f751ae5878dbfb8fc929f88186997937e"
+          },
+          "new": {
+            "png_sha256": "e057dad0ead8b583e6b0ef40e3259bfbec4dd1acb40e4aef01454197781391d6",
+            "rgb_sha256": "a950c93a98ae7231842f17abb28e2f846771b1ab9f7c0f1317efde50376fc0c0"
+          }
+        },
+        {
+          "scene": "Hurricane-Melissa-Oct-2025_0_0",
+          "x": 0,
+          "y": 0,
+          "valid": [
+            1.0,
+            1.0
+          ],
+          "ties": 0,
+          "status": "response_only_fewer_than_eight_ties",
+          "old": {
+            "png_sha256": "fffdbdbb6859ac9555cdf3eb1164b89bce37c94b4724482840144c0e6c566ce5",
+            "rgb_sha256": "cd8ed774de7a82fc1f49b63929c669ce9b8b3b86f0bd9b1ba673a441c7b4a797"
+          },
+          "new": {
+            "png_sha256": "8a944874237af2ddaff1f5691f4a73a0c2a88ee18d507a54c5e62fd94137a09a",
+            "rgb_sha256": "d8c026eb3aac7169c1ff495797b82054ae6e582019433c0ded2c92730ee2cbf8"
+          }
+        },
+        {
+          "scene": "Hurricane-Melissa-Oct-2025_0_4096",
+          "x": 0,
+          "y": 4096,
+          "valid": [
+            1.0,
+            1.0
+          ],
+          "ties": 0,
+          "status": "response_only_fewer_than_eight_ties",
+          "old": {
+            "png_sha256": "4c6fe51f6e3024e9b8f39219ece2d6e22bb21de625baed0a1fec00f9ce17013f",
+            "rgb_sha256": "f8d800db258e94e59d82139236f37ad05299ac400661e332c4b13db28e2ee2cc"
+          },
+          "new": {
+            "png_sha256": "5d640a5d36fc36c06e2b4b09f72c2f3f02a9057a0b47cb1364c562b994c4cd90",
+            "rgb_sha256": "6c63e8d689d77b5733267d8a315d41db2483c353eef7023f604dcb88b8c1c20d"
+          }
+        }
+      ]
+    },
+    {
+      "event": "Earthquake-Myanmar-March-2025",
+      "phase": "metadata_extension",
+      "dates": [
+        {
+          "item": "https://maxar-opendata.s3.amazonaws.com/events/Earthquake-Myanmar-March-2025/ard/46/122000311110/2025-03-09/103001010F543300.json",
+          "visual": "https://maxar-opendata.s3.amazonaws.com/events/Earthquake-Myanmar-March-2025/ard/46/122000311110/2025-03-09/103001010F543300-visual.tif",
+          "catalog_id": "103001010F543300",
+          "time": "2025-03-09 04:14:45Z",
+          "platform": "WV02",
+          "off_nadir": 9.2,
+          "cloud_percent": 0,
+          "gsd": 0.47,
+          "epsg": 32646,
+          "grid": "MXRA-Z46-122000311110",
+          "transform": [
+            0.30517578125,
+            0.0,
+            809843.75,
+            0.0,
+            -0.30517578125,
+            2400156.25,
+            0.0,
+            0.0,
+            1.0
+          ],
+          "shape": [
+            17408,
+            17408
+          ]
+        },
+        {
+          "item": "https://maxar-opendata.s3.amazonaws.com/events/Earthquake-Myanmar-March-2025/ard/46/122000311110/2025-03-20/103001010F5F2A00.json",
+          "visual": "https://maxar-opendata.s3.amazonaws.com/events/Earthquake-Myanmar-March-2025/ard/46/122000311110/2025-03-20/103001010F5F2A00-visual.tif",
+          "catalog_id": "103001010F5F2A00",
+          "time": "2025-03-20 04:16:10Z",
+          "platform": "WV02",
+          "off_nadir": 10.8,
+          "cloud_percent": 0,
+          "gsd": 0.48,
+          "epsg": 32646,
+          "grid": "MXRA-Z46-122000311110",
+          "transform": [
+            0.30517578125,
+            0.0,
+            809843.75,
+            0.0,
+            -0.30517578125,
+            2400156.25,
+            0.0,
+            0.0,
+            1.0
+          ],
+          "shape": [
+            17408,
+            17408
+          ]
+        }
+      ],
+      "windows": [
+        {
+          "scene": "Earthquake-Myanmar-March-2025_1024_7168",
+          "x": 1024,
+          "y": 7168,
+          "valid": [
+            1.0,
+            1.0
+          ],
+          "ties": 115,
+          "status": "native_and_response",
+          "old": {
+            "png_sha256": "ae1e4bf1fad0adf55de02bbe36bd4a683eac6c3bc917087df26207e49b3c393c",
+            "rgb_sha256": "0dcf4babc2889b4cb83ad7c3ea2810558781753df52224b9a338965b08fd6c87"
+          },
+          "new": {
+            "png_sha256": "4e7ee1c1def6d8d12a88c54cf7f658ac6870080ed52d98f76385e0fd1afad6fd",
+            "rgb_sha256": "ffb452da33c306127fa91239e5a7ed5321183f98971cce01e4c76707d40c4c5e"
+          }
+        },
+        {
+          "scene": "Earthquake-Myanmar-March-2025_12288_8192",
+          "x": 12288,
+          "y": 8192,
+          "valid": [
+            1.0,
+            1.0
+          ],
+          "ties": 109,
+          "status": "native_and_response",
+          "old": {
+            "png_sha256": "ee801edc0c0f174c7613368b669931842076ae511ba179d47e15ab1955cd3e02",
+            "rgb_sha256": "e20bd50a4072cc8fad62631bd111ff08c23fb8b3ddec2057ae82573585477cc0"
+          },
+          "new": {
+            "png_sha256": "a67261a11b3d27d42743aa89c16051fa2ac5acd47f531a3243a974b355817aaf",
+            "rgb_sha256": "e2a65231e88abfe95496f28b415c05891865ffcfafe4639f1a979e91aac2bc72"
+          }
+        },
+        {
+          "scene": "Earthquake-Myanmar-March-2025_10240_15360",
+          "x": 10240,
+          "y": 15360,
+          "valid": [
+            1.0,
+            1.0
+          ],
+          "ties": 80,
+          "status": "native_and_response",
+          "old": {
+            "png_sha256": "48c8e3dde9c300207704980be3afbd3fcc3a71701472f16925f74f4ec47640a4",
+            "rgb_sha256": "8aeeb2369d0736006535cb6305260e89c8043570ba3efc92d70b814f6db3a39f"
+          },
+          "new": {
+            "png_sha256": "1faa0389580a8f3eebcd274cc9b072aed55dec31777390f5a055235e6b2007bf",
+            "rgb_sha256": "a4768cbe6f56ebd851e27def85eedad1fdedc28eb4c9fa7e77a29225e461ac0e"
+          }
+        },
+        {
+          "scene": "Earthquake-Myanmar-March-2025_5120_14336",
+          "x": 5120,
+          "y": 14336,
+          "valid": [
+            1.0,
+            1.0
+          ],
+          "ties": 106,
+          "status": "native_and_response",
+          "old": {
+            "png_sha256": "062344ab1646137d99923d7e0f7bc00f74d34e4ead6e0828ebcb0a445990e9b7",
+            "rgb_sha256": "67b3dc2c21d902d700a29d7a4745ea6380d1c1cbe509b061a954a8631dacd9fc"
+          },
+          "new": {
+            "png_sha256": "a84f566313f386d4ec40d74892dca58e060027dd34bd4cff7aec13535bd4cea6",
+            "rgb_sha256": "c7dcb10317e7f7816a91d0439e4cd6b7e6e42b195d6a550601c2164d95ed48b3"
+          }
+        }
+      ]
+    },
+    {
+      "event": "Morocco-Earthquake-Sept-2023",
+      "phase": "metadata_extension",
+      "dates": [
+        {
+          "item": "https://maxar-opendata.s3.amazonaws.com/events/Morocco-Earthquake-Sept-2023/ard/29/031313310130/2023-05-30/10300500DEF95200.json",
+          "visual": "https://maxar-opendata.s3.amazonaws.com/events/Morocco-Earthquake-Sept-2023/ard/29/031313310130/2023-05-30/10300500DEF95200-visual.tif",
+          "catalog_id": "10300500DEF95200",
+          "time": "2023-05-30 11:21:07Z",
+          "platform": "WV02",
+          "off_nadir": 13.8,
+          "cloud_percent": 0,
+          "gsd": 0.49,
+          "epsg": 32629,
+          "grid": "MXRA-Z29-031313310130",
+          "transform": [
+            0.30517578125,
+            0.0,
+            449843.75,
+            0.0,
+            -0.30517578125,
+            3350156.25,
+            0.0,
+            0.0,
+            1.0
+          ],
+          "shape": [
+            17408,
+            17408
+          ]
+        },
+        {
+          "item": "https://maxar-opendata.s3.amazonaws.com/events/Morocco-Earthquake-Sept-2023/ard/29/031313310130/2023-06-15/10300500DFF94600.json",
+          "visual": "https://maxar-opendata.s3.amazonaws.com/events/Morocco-Earthquake-Sept-2023/ard/29/031313310130/2023-06-15/10300500DFF94600-visual.tif",
+          "catalog_id": "10300500DFF94600",
+          "time": "2023-06-15 11:34:17Z",
+          "platform": "WV02",
+          "off_nadir": 9.4,
+          "cloud_percent": 0,
+          "gsd": 0.48,
+          "epsg": 32629,
+          "grid": "MXRA-Z29-031313310130",
+          "transform": [
+            0.30517578125,
+            0.0,
+            449843.75,
+            0.0,
+            -0.30517578125,
+            3350156.25,
+            0.0,
+            0.0,
+            1.0
+          ],
+          "shape": [
+            17408,
+            17408
+          ]
+        }
+      ],
+      "windows": [
+        {
+          "scene": "Morocco-Earthquake-Sept-2023_3072_9216",
+          "x": 3072,
+          "y": 9216,
+          "valid": [
+            1.0,
+            1.0
+          ],
+          "ties": 95,
+          "status": "native_and_response",
+          "old": {
+            "png_sha256": "59ae0d8ad7fe2a15f4677072ce6f25cba9f067b86bc547af541d5bc0f5025327",
+            "rgb_sha256": "29c960dec1eae5c814f5e745bfb2b9bb0ef44be9d4c2859df270ec444e7f6227"
+          },
+          "new": {
+            "png_sha256": "a8545c8e05aacb3e94d6889430d19ed1d4e40f34e1bbedbed88941b72e59d21d",
+            "rgb_sha256": "5b0b6d68484c3a6389f7a8688023f505a579351ec21a75dca727caf7c8ca3299"
+          }
+        }
+      ]
+    }
+  ]
+}

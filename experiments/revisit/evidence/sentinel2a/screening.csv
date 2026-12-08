@@ -1,0 +1,17 @@
+site,longitude,latitude,candidate_date_pairs,excluded_missing_angles,excluded_angle,excluded_window,selected_windows,status
+Davis,-121.75,38.53,11,0,0,1,1,retained
+Imperial,-115.55,32.92,2,0,0,0,1,retained
+Lethbridge,-112.51,49.68,1,1,0,0,0,no_qualifying_pair_in_locked_search
+RedRiver,-97.3,47.06,1,0,0,1,0,no_qualifying_pair_in_locked_search
+Beauce,1.54,48.17,0,0,0,0,0,no_date_pair
+PoValley,10.1,44.83,4,0,0,2,1,retained
+Ebro,-0.46,41.51,50,0,0,0,1,retained
+Flevoland,5.56,52.45,1,0,0,1,0,no_qualifying_pair_in_locked_search
+Harran,39.07,36.87,18,0,0,0,1,retained
+Punjab,75.35,30.63,0,0,0,0,0,no_date_pair
+NileDelta,30.97,30.72,28,0,2,1,1,retained
+Pampas,-60.62,-34.11,1,0,0,0,1,retained
+Riverina,146.12,-34.38,22,0,0,4,1,retained
+Canterbury,171.93,-43.73,0,0,0,0,0,no_date_pair
+FreeState,26.4,-28.04,10,0,0,4,1,retained
+Kanto,139.67,36.13,0,0,0,0,0,no_date_pair

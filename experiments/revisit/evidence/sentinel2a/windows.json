@@ -1,0 +1,936 @@
+{
+  "cohort": "sentinel2a",
+  "size_px": 512,
+  "cap_bpp": 0.018,
+  "source": "Copernicus Sentinel-2A Level-2A via Earth Search",
+  "study_manifest_sha256": "3d63677684567ce12450c78c87e38c6fae946a9bc10e9ec670caaae5d35f0dc8",
+  "events": [
+    {
+      "event": "Davis",
+      "phase": "fixed_center",
+      "dates": [
+        {
+          "item": "https://earth-search.aws.element84.com/v1/collections/sentinel-2-l2a/items/S2A_10SFH_20240702_0_L2A",
+          "visual": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/10/S/FH/2024/7/S2A_10SFH_20240702_0_L2A/TCI.tif",
+          "catalog_id": "S2A_10SFH_20240702_0_L2A",
+          "time": "2024-07-02",
+          "platform": "sentinel-2a",
+          "rgb_zenith_deg": {
+            "1": 3.31027376515456,
+            "2": 3.41383126811356,
+            "3": 3.52307010631843
+          },
+          "off_nadir": 3.52307010631843,
+          "angle_source": "maximum of granule-mean visible-band viewing zeniths",
+          "orbit": "113",
+          "epsg": 32610,
+          "grid": "MGRS-10SFH",
+          "gsd": 10,
+          "transform": [
+            10,
+            0,
+            600000,
+            0,
+            -10,
+            4300020
+          ],
+          "shape": [
+            10980,
+            10980
+          ],
+          "cloud_percent": 0.002485,
+          "angle_xml": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/10/S/FH/2024/7/S2A_10SFH_20240702_0_L2A/granule_metadata.xml",
+          "scl": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/10/S/FH/2024/7/S2A_10SFH_20240702_0_L2A/SCL.tif",
+          "product_uri": "S2A_MSIL2A_20240702T184921_N0510_R113_T10SFH_20240703T012344.SAFE"
+        },
+        {
+          "item": "https://earth-search.aws.element84.com/v1/collections/sentinel-2-l2a/items/S2A_10SFH_20240722_0_L2A",
+          "visual": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/10/S/FH/2024/7/S2A_10SFH_20240722_0_L2A/TCI.tif",
+          "catalog_id": "S2A_10SFH_20240722_0_L2A",
+          "time": "2024-07-22",
+          "platform": "sentinel-2a",
+          "rgb_zenith_deg": {
+            "1": 3.30088075014803,
+            "2": 3.41216360303652,
+            "3": 3.52138080473287
+          },
+          "off_nadir": 3.52138080473287,
+          "angle_source": "maximum of granule-mean visible-band viewing zeniths",
+          "orbit": "113",
+          "epsg": 32610,
+          "grid": "MGRS-10SFH",
+          "gsd": 10,
+          "transform": [
+            10,
+            0,
+            600000,
+            0,
+            -10,
+            4300020
+          ],
+          "shape": [
+            10980,
+            10980
+          ],
+          "cloud_percent": 8.3e-05,
+          "angle_xml": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/10/S/FH/2024/7/S2A_10SFH_20240722_0_L2A/granule_metadata.xml",
+          "scl": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/10/S/FH/2024/7/S2A_10SFH_20240722_0_L2A/SCL.tif",
+          "product_uri": "S2A_MSIL2A_20240722T184921_N0510_R113_T10SFH_20240723T013254.SAFE"
+        }
+      ],
+      "windows": [
+        {
+          "scene": "Davis",
+          "x": 638,
+          "y": 3208,
+          "valid": [
+            0.9999961853027344,
+            0.9999809265136719
+          ],
+          "ties": 160,
+          "status": "native_and_response",
+          "scl_clear": [
+            1.0,
+            1.0
+          ],
+          "old": {
+            "png_sha256": "0c79945396e5b198c0addf8ac0ba62b6eb134db42807589cc7ef73d82ffb052a",
+            "rgb_sha256": "5c289d9e8d67758931510f2ade9a7532004ac1d9891bddc65c6748bf4561b1e4"
+          },
+          "new": {
+            "png_sha256": "2346dbb79a05e802a9fda0241f92d364611ab4caa8d93358ce70a338eafd51d4",
+            "rgb_sha256": "131674c04c2b72586d8b877deb083a1cc35b86ac833d2c68e933f54b4bf4ca74"
+          }
+        }
+      ],
+      "center_lon_lat": [
+        -121.75,
+        38.53
+      ]
+    },
+    {
+      "event": "Imperial",
+      "phase": "fixed_center",
+      "dates": [
+        {
+          "item": "https://earth-search.aws.element84.com/v1/collections/sentinel-2-l2a/items/S2A_11SPS_20240723_0_L2A",
+          "visual": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/11/S/PS/2024/7/S2A_11SPS_20240723_0_L2A/TCI.tif",
+          "catalog_id": "S2A_11SPS_20240723_0_L2A",
+          "time": "2024-07-23",
+          "platform": "sentinel-2a",
+          "rgb_zenith_deg": {
+            "1": 3.19900184816412,
+            "2": 3.29867310398236,
+            "3": 3.4120769185399
+          },
+          "off_nadir": 3.4120769185399,
+          "angle_source": "maximum of granule-mean visible-band viewing zeniths",
+          "orbit": "127",
+          "epsg": 32611,
+          "grid": "MGRS-11SPS",
+          "gsd": 10,
+          "transform": [
+            10,
+            0,
+            600000,
+            0,
+            -10,
+            3700020
+          ],
+          "shape": [
+            10980,
+            10980
+          ],
+          "cloud_percent": 0.041762,
+          "angle_xml": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/11/S/PS/2024/7/S2A_11SPS_20240723_0_L2A/granule_metadata.xml",
+          "scl": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/11/S/PS/2024/7/S2A_11SPS_20240723_0_L2A/SCL.tif",
+          "product_uri": "S2A_MSIL2A_20240723T181921_N0511_R127_T11SPS_20240724T015000.SAFE"
+        },
+        {
+          "item": "https://earth-search.aws.element84.com/v1/collections/sentinel-2-l2a/items/S2A_11SPS_20240802_0_L2A",
+          "visual": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/11/S/PS/2024/8/S2A_11SPS_20240802_0_L2A/TCI.tif",
+          "catalog_id": "S2A_11SPS_20240802_0_L2A",
+          "time": "2024-08-02",
+          "platform": "sentinel-2a",
+          "rgb_zenith_deg": {
+            "1": 3.22413144740141,
+            "2": 3.32332126287418,
+            "3": 3.43422283724355
+          },
+          "off_nadir": 3.43422283724355,
+          "angle_source": "maximum of granule-mean visible-band viewing zeniths",
+          "orbit": "127",
+          "epsg": 32611,
+          "grid": "MGRS-11SPS",
+          "gsd": 10,
+          "transform": [
+            10,
+            0,
+            600000,
+            0,
+            -10,
+            3700020
+          ],
+          "shape": [
+            10980,
+            10980
+          ],
+          "cloud_percent": 13.446823,
+          "angle_xml": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/11/S/PS/2024/8/S2A_11SPS_20240802_0_L2A/granule_metadata.xml",
+          "scl": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/11/S/PS/2024/8/S2A_11SPS_20240802_0_L2A/SCL.tif",
+          "product_uri": "S2A_MSIL2A_20240802T181921_N0511_R127_T11SPS_20240803T020050.SAFE"
+        }
+      ],
+      "windows": [
+        {
+          "scene": "Imperial",
+          "x": 3302,
+          "y": 5410,
+          "valid": [
+            1.0,
+            1.0
+          ],
+          "ties": 162,
+          "status": "native_and_response",
+          "scl_clear": [
+            0.9999847412109375,
+            1.0
+          ],
+          "old": {
+            "png_sha256": "61bc46d767ef5aae081b408b5ed6669fc90c022a32a96c55fd5739c808364e64",
+            "rgb_sha256": "6b94dee8b5a75b3f9b08c973c0d7e80153ff882ebe6a37f9a4004f1ab66db5ae"
+          },
+          "new": {
+            "png_sha256": "0814bbb7c9f78d6c8f11a5364ddc79f42f1edf940368af66dd16908265331729",
+            "rgb_sha256": "6bb295b06437f4c247f3e85b2731bd1cb35612767c0cb28069678b38acf921ac"
+          }
+        }
+      ],
+      "center_lon_lat": [
+        -115.55,
+        32.92
+      ]
+    },
+    {
+      "event": "PoValley",
+      "phase": "fixed_center",
+      "dates": [
+        {
+          "item": "https://earth-search.aws.element84.com/v1/collections/sentinel-2-l2a/items/S2A_32TNQ_20240719_0_L2A",
+          "visual": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/32/T/NQ/2024/7/S2A_32TNQ_20240719_0_L2A/TCI.tif",
+          "catalog_id": "S2A_32TNQ_20240719_0_L2A",
+          "time": "2024-07-19",
+          "platform": "sentinel-2a",
+          "rgb_zenith_deg": {
+            "1": 4.86317928521469,
+            "2": 4.9255269513988,
+            "3": 5.00017519772525
+          },
+          "off_nadir": 5.00017519772525,
+          "angle_source": "maximum of granule-mean visible-band viewing zeniths",
+          "orbit": "065",
+          "epsg": 32632,
+          "grid": "MGRS-32TNQ",
+          "gsd": 10,
+          "transform": [
+            10,
+            0,
+            499980,
+            0,
+            -10,
+            5000040
+          ],
+          "shape": [
+            10980,
+            10980
+          ],
+          "cloud_percent": 11.015932,
+          "angle_xml": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/32/T/NQ/2024/7/S2A_32TNQ_20240719_0_L2A/granule_metadata.xml",
+          "scl": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/32/T/NQ/2024/7/S2A_32TNQ_20240719_0_L2A/SCL.tif",
+          "product_uri": "S2A_MSIL2A_20240719T102021_N0510_R065_T32TNQ_20240719T141151.SAFE"
+        },
+        {
+          "item": "https://earth-search.aws.element84.com/v1/collections/sentinel-2-l2a/items/S2A_32TNQ_20240729_0_L2A",
+          "visual": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/32/T/NQ/2024/7/S2A_32TNQ_20240729_0_L2A/TCI.tif",
+          "catalog_id": "S2A_32TNQ_20240729_0_L2A",
+          "time": "2024-07-29",
+          "platform": "sentinel-2a",
+          "rgb_zenith_deg": {
+            "1": 4.91559415028081,
+            "2": 4.98359283116205,
+            "3": 5.05694076758934
+          },
+          "off_nadir": 5.05694076758934,
+          "angle_source": "maximum of granule-mean visible-band viewing zeniths",
+          "orbit": "065",
+          "epsg": 32632,
+          "grid": "MGRS-32TNQ",
+          "gsd": 10,
+          "transform": [
+            10,
+            0,
+            499980,
+            0,
+            -10,
+            5000040
+          ],
+          "shape": [
+            10980,
+            10980
+          ],
+          "cloud_percent": 2.519696,
+          "angle_xml": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/32/T/NQ/2024/7/S2A_32TNQ_20240729_0_L2A/granule_metadata.xml",
+          "scl": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/32/T/NQ/2024/7/S2A_32TNQ_20240729_0_L2A/SCL.tif",
+          "product_uri": "S2A_MSIL2A_20240729T102021_N0511_R065_T32TNQ_20240729T194952.SAFE"
+        }
+      ],
+      "windows": [
+        {
+          "scene": "PoValley",
+          "x": 8440,
+          "y": 3282,
+          "valid": [
+            1.0,
+            1.0
+          ],
+          "ties": 193,
+          "status": "native_and_response",
+          "scl_clear": [
+            1.0,
+            1.0
+          ],
+          "old": {
+            "png_sha256": "31e9819a4c76f1d7a8a7a8e9dd0c5d4861873aeb321e1add1374e7e169b828de",
+            "rgb_sha256": "98918889fb046d5e3ce3b1fe4652d5bc8e2a5a49798a472c36b158b136f3ef38"
+          },
+          "new": {
+            "png_sha256": "ce3e11068035709c6ed16adbc5a81337372cc40cfdcdec11e86a0a5d9dcfa478",
+            "rgb_sha256": "0e0d91dfaef101572042a88642bae5ee1814c00c95b02d04abfa9d818f62c21b"
+          }
+        }
+      ],
+      "center_lon_lat": [
+        10.1,
+        44.83
+      ]
+    },
+    {
+      "event": "Ebro",
+      "phase": "fixed_center",
+      "dates": [
+        {
+          "item": "https://earth-search.aws.element84.com/v1/collections/sentinel-2-l2a/items/S2A_30TYM_20240807_0_L2A",
+          "visual": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/30/T/YM/2024/8/S2A_30TYM_20240807_0_L2A/TCI.tif",
+          "catalog_id": "S2A_30TYM_20240807_0_L2A",
+          "time": "2024-08-07",
+          "platform": "sentinel-2a",
+          "rgb_zenith_deg": {
+            "1": 2.85681674382217,
+            "2": 2.96158358063657,
+            "3": 3.07893997991913
+          },
+          "off_nadir": 3.07893997991913,
+          "angle_source": "maximum of granule-mean visible-band viewing zeniths",
+          "orbit": "051",
+          "epsg": 32630,
+          "grid": "MGRS-30TYM",
+          "gsd": 10,
+          "transform": [
+            10,
+            0,
+            699960,
+            0,
+            -10,
+            4700040
+          ],
+          "shape": [
+            10980,
+            10980
+          ],
+          "cloud_percent": 0.531617,
+          "angle_xml": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/30/T/YM/2024/8/S2A_30TYM_20240807_0_L2A/granule_metadata.xml",
+          "scl": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/30/T/YM/2024/8/S2A_30TYM_20240807_0_L2A/SCL.tif",
+          "product_uri": "S2A_MSIL2A_20240807T105031_N0511_R051_T30TYM_20240807T165407.SAFE"
+        },
+        {
+          "item": "https://earth-search.aws.element84.com/v1/collections/sentinel-2-l2a/items/S2A_30TYM_20240817_0_L2A",
+          "visual": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/30/T/YM/2024/8/S2A_30TYM_20240817_0_L2A/TCI.tif",
+          "catalog_id": "S2A_30TYM_20240817_0_L2A",
+          "time": "2024-08-17",
+          "platform": "sentinel-2a",
+          "rgb_zenith_deg": {
+            "1": 2.8581308372019,
+            "2": 2.96281464126093,
+            "3": 3.08383297727877
+          },
+          "off_nadir": 3.08383297727877,
+          "angle_source": "maximum of granule-mean visible-band viewing zeniths",
+          "orbit": "051",
+          "epsg": 32630,
+          "grid": "MGRS-30TYM",
+          "gsd": 10,
+          "transform": [
+            10,
+            0,
+            699960,
+            0,
+            -10,
+            4700040
+          ],
+          "shape": [
+            10980,
+            10980
+          ],
+          "cloud_percent": 7.121147,
+          "angle_xml": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/30/T/YM/2024/8/S2A_30TYM_20240817_0_L2A/granule_metadata.xml",
+          "scl": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/30/T/YM/2024/8/S2A_30TYM_20240817_0_L2A/SCL.tif",
+          "product_uri": "S2A_MSIL2A_20240817T105031_N0511_R051_T30TYM_20240817T152252.SAFE"
+        }
+      ],
+      "windows": [
+        {
+          "scene": "Ebro",
+          "x": 944,
+          "y": 9898,
+          "valid": [
+            0.9999847412109375,
+            0.99969482421875
+          ],
+          "ties": 211,
+          "status": "native_and_response",
+          "scl_clear": [
+            1.0,
+            1.0
+          ],
+          "old": {
+            "png_sha256": "9e0e0219b070fb6609908d6b3f82aa85bc1c7bf75dad7ca0f326dda6be30d70a",
+            "rgb_sha256": "2f8f07266bbdb500f9e718958e417809384114b717490b747b299464e5f24457"
+          },
+          "new": {
+            "png_sha256": "0f2ad470f2203af8d364abf039f52f7104af888750cb8210012436dd836dec78",
+            "rgb_sha256": "c4af2ed6f12689ca9584e7602a8e17a8440fb469aabe8cc9fb4dbf6a95bacc13"
+          }
+        }
+      ],
+      "center_lon_lat": [
+        -0.46,
+        41.51
+      ]
+    },
+    {
+      "event": "Harran",
+      "phase": "fixed_center",
+      "dates": [
+        {
+          "item": "https://earth-search.aws.element84.com/v1/collections/sentinel-2-l2a/items/S2A_37SEA_20240809_0_L2A",
+          "visual": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/37/S/EA/2024/8/S2A_37SEA_20240809_0_L2A/TCI.tif",
+          "catalog_id": "S2A_37SEA_20240809_0_L2A",
+          "time": "2024-08-09",
+          "platform": "sentinel-2a",
+          "rgb_zenith_deg": {
+            "1": 4.90363045220721,
+            "2": 4.97182073040915,
+            "3": 5.04416341500408
+          },
+          "off_nadir": 5.04416341500408,
+          "angle_source": "maximum of granule-mean visible-band viewing zeniths",
+          "orbit": "078",
+          "epsg": 32637,
+          "grid": "MGRS-37SEA",
+          "gsd": 10,
+          "transform": [
+            10,
+            0,
+            499980,
+            0,
+            -10,
+            4100040
+          ],
+          "shape": [
+            10980,
+            10980
+          ],
+          "cloud_percent": 0,
+          "angle_xml": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/37/S/EA/2024/8/S2A_37SEA_20240809_0_L2A/granule_metadata.xml",
+          "scl": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/37/S/EA/2024/8/S2A_37SEA_20240809_0_L2A/SCL.tif",
+          "product_uri": "S2A_MSIL2A_20240809T080611_N0511_R078_T37SEA_20240809T125749.SAFE"
+        },
+        {
+          "item": "https://earth-search.aws.element84.com/v1/collections/sentinel-2-l2a/items/S2A_37SEA_20240819_0_L2A",
+          "visual": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/37/S/EA/2024/8/S2A_37SEA_20240819_0_L2A/TCI.tif",
+          "catalog_id": "S2A_37SEA_20240819_0_L2A",
+          "time": "2024-08-19",
+          "platform": "sentinel-2a",
+          "rgb_zenith_deg": {
+            "1": 4.86921932034682,
+            "2": 4.92542115253017,
+            "3": 5.00061195672
+          },
+          "off_nadir": 5.00061195672,
+          "angle_source": "maximum of granule-mean visible-band viewing zeniths",
+          "orbit": "078",
+          "epsg": 32637,
+          "grid": "MGRS-37SEA",
+          "gsd": 10,
+          "transform": [
+            10,
+            0,
+            499980,
+            0,
+            -10,
+            4100040
+          ],
+          "shape": [
+            10980,
+            10980
+          ],
+          "cloud_percent": 0.005693,
+          "angle_xml": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/37/S/EA/2024/8/S2A_37SEA_20240819_0_L2A/granule_metadata.xml",
+          "scl": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/37/S/EA/2024/8/S2A_37SEA_20240819_0_L2A/SCL.tif",
+          "product_uri": "S2A_MSIL2A_20240819T080611_N0511_R078_T37SEA_20240819T125547.SAFE"
+        }
+      ],
+      "windows": [
+        {
+          "scene": "Harran",
+          "x": 368,
+          "y": 1702,
+          "valid": [
+            1.0,
+            1.0
+          ],
+          "ties": 197,
+          "status": "native_and_response",
+          "scl_clear": [
+            1.0,
+            1.0
+          ],
+          "old": {
+            "png_sha256": "6ed398099c4c65f36a3b3b633e4ba1aa8418d3deecbb8436dd933b87ca6d45ae",
+            "rgb_sha256": "b0336a80f3660fbd3723a29270bf95e112405666da071efb6ebc90737a436d41"
+          },
+          "new": {
+            "png_sha256": "4e590c1bc8aa8e7e59ff4765c280e8bad8dced07f5e0695de2872c281f8ac617",
+            "rgb_sha256": "c0f8e1b1433e4bab3e7e54f6e761d31a5b76b06210e18b61e7746ca626e7d78d"
+          }
+        }
+      ],
+      "center_lon_lat": [
+        39.07,
+        36.87
+      ]
+    },
+    {
+      "event": "NileDelta",
+      "phase": "fixed_center",
+      "dates": [
+        {
+          "item": "https://earth-search.aws.element84.com/v1/collections/sentinel-2-l2a/items/S2A_36RTV_20240719_0_L2A",
+          "visual": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/36/R/TV/2024/7/S2A_36RTV_20240719_0_L2A/TCI.tif",
+          "catalog_id": "S2A_36RTV_20240719_0_L2A",
+          "time": "2024-07-19",
+          "platform": "sentinel-2a",
+          "rgb_zenith_deg": {
+            "1": 4.78404472983251,
+            "2": 4.83951891450923,
+            "3": 4.91616152979323
+          },
+          "off_nadir": 4.91616152979323,
+          "angle_source": "maximum of granule-mean visible-band viewing zeniths",
+          "orbit": "064",
+          "epsg": 32636,
+          "grid": "MGRS-36RTV",
+          "gsd": 10,
+          "transform": [
+            10,
+            0,
+            199980,
+            0,
+            -10,
+            3500040
+          ],
+          "shape": [
+            10980,
+            10980
+          ],
+          "cloud_percent": 0.958739,
+          "angle_xml": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/36/R/TV/2024/7/S2A_36RTV_20240719_0_L2A/granule_metadata.xml",
+          "scl": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/36/R/TV/2024/7/S2A_36RTV_20240719_0_L2A/SCL.tif",
+          "product_uri": "S2A_MSIL2A_20240719T083601_N0510_R064_T36RTV_20240719T125650.SAFE"
+        },
+        {
+          "item": "https://earth-search.aws.element84.com/v1/collections/sentinel-2-l2a/items/S2A_36RTV_20240729_1_L2A",
+          "visual": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/36/R/TV/2024/7/S2A_36RTV_20240729_1_L2A/TCI.tif",
+          "catalog_id": "S2A_36RTV_20240729_1_L2A",
+          "time": "2024-07-29",
+          "platform": "sentinel-2a",
+          "rgb_zenith_deg": {
+            "1": 4.87826723339363,
+            "2": 4.9461132438043,
+            "3": 5.01978937167855
+          },
+          "off_nadir": 5.01978937167855,
+          "angle_source": "maximum of granule-mean visible-band viewing zeniths",
+          "orbit": "064",
+          "epsg": 32636,
+          "grid": "MGRS-36RTV",
+          "gsd": 10,
+          "transform": [
+            10,
+            0,
+            199980,
+            0,
+            -10,
+            3500040
+          ],
+          "shape": [
+            10980,
+            10980
+          ],
+          "cloud_percent": 0.136436,
+          "angle_xml": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/36/R/TV/2024/7/S2A_36RTV_20240729_1_L2A/granule_metadata.xml",
+          "scl": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/36/R/TV/2024/7/S2A_36RTV_20240729_1_L2A/SCL.tif",
+          "product_uri": "S2A_MSIL2A_20240729T083601_N0511_R064_T36RTV_20240729T163252.SAFE"
+        }
+      ],
+      "windows": [
+        {
+          "scene": "NileDelta",
+          "x": 10308,
+          "y": 9714,
+          "valid": [
+            1.0,
+            1.0
+          ],
+          "ties": 210,
+          "status": "native_and_response",
+          "scl_clear": [
+            1.0,
+            1.0
+          ],
+          "old": {
+            "png_sha256": "0a2e53d30ee37ddf2e8604b76e09c5aee7ebdf392d6a23f65b33ad971dee9aeb",
+            "rgb_sha256": "5f0b9507d34fcc9cc0f5821f30bf57032fddc12b09e0538c387a8e56ca9c24cd"
+          },
+          "new": {
+            "png_sha256": "ea0f0e0ff2ed82acc7cda4d8a3963197c91153c1d02cf330445447c9d6e8f516",
+            "rgb_sha256": "4fd6865e60410fac723e3cad83c619049fed11b6ebd9dec64d4eae4529c2f92a"
+          }
+        }
+      ],
+      "center_lon_lat": [
+        30.97,
+        30.72
+      ]
+    },
+    {
+      "event": "Pampas",
+      "phase": "fixed_center",
+      "dates": [
+        {
+          "item": "https://earth-search.aws.element84.com/v1/collections/sentinel-2-l2a/items/S2A_20HQH_20240709_0_L2A",
+          "visual": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/20/H/QH/2024/7/S2A_20HQH_20240709_0_L2A/TCI.tif",
+          "catalog_id": "S2A_20HQH_20240709_0_L2A",
+          "time": "2024-07-09",
+          "platform": "sentinel-2a",
+          "rgb_zenith_deg": {
+            "1": 7.34596946038506,
+            "2": 7.37582379840273,
+            "3": 7.41569750534687
+          },
+          "off_nadir": 7.41569750534687,
+          "angle_source": "maximum of granule-mean visible-band viewing zeniths",
+          "orbit": "067",
+          "epsg": 32720,
+          "grid": "MGRS-20HQH",
+          "gsd": 10,
+          "transform": [
+            10,
+            0,
+            699960,
+            0,
+            -10,
+            6300040
+          ],
+          "shape": [
+            10980,
+            10980
+          ],
+          "cloud_percent": 0.012596,
+          "angle_xml": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/20/H/QH/2024/7/S2A_20HQH_20240709_0_L2A/granule_metadata.xml",
+          "scl": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/20/H/QH/2024/7/S2A_20HQH_20240709_0_L2A/SCL.tif",
+          "product_uri": "S2A_MSIL2A_20240709T135711_N0510_R067_T20HQH_20240709T193851.SAFE"
+        },
+        {
+          "item": "https://earth-search.aws.element84.com/v1/collections/sentinel-2-l2a/items/S2A_20HQH_20240729_0_L2A",
+          "visual": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/20/H/QH/2024/7/S2A_20HQH_20240729_0_L2A/TCI.tif",
+          "catalog_id": "S2A_20HQH_20240729_0_L2A",
+          "time": "2024-07-29",
+          "platform": "sentinel-2a",
+          "rgb_zenith_deg": {
+            "1": 7.32031694325955,
+            "2": 7.35291560297344,
+            "3": 7.39408925220253
+          },
+          "off_nadir": 7.39408925220253,
+          "angle_source": "maximum of granule-mean visible-band viewing zeniths",
+          "orbit": "067",
+          "epsg": 32720,
+          "grid": "MGRS-20HQH",
+          "gsd": 10,
+          "transform": [
+            10,
+            0,
+            699960,
+            0,
+            -10,
+            6300040
+          ],
+          "shape": [
+            10980,
+            10980
+          ],
+          "cloud_percent": 0.609244,
+          "angle_xml": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/20/H/QH/2024/7/S2A_20HQH_20240729_0_L2A/granule_metadata.xml",
+          "scl": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/20/H/QH/2024/7/S2A_20HQH_20240729_0_L2A/SCL.tif",
+          "product_uri": "S2A_MSIL2A_20240729T140051_N0511_R067_T20HQH_20240729T222810.SAFE"
+        }
+      ],
+      "windows": [
+        {
+          "scene": "Pampas",
+          "x": 1700,
+          "y": 7438,
+          "valid": [
+            0.9986724853515625,
+            0.9998588562011719
+          ],
+          "ties": 186,
+          "status": "native_and_response",
+          "scl_clear": [
+            0.9995880126953125,
+            1.0
+          ],
+          "old": {
+            "png_sha256": "a7c5614f6d740dd50ac9509da029a7bdb5978b71ac245a5bd8c88ff6edfcecc0",
+            "rgb_sha256": "39eac7866d8ce9dbb9281541a8b303ece86a4542c029b149382131ac6f7693c8"
+          },
+          "new": {
+            "png_sha256": "cdaee23747d322048622ad3bdcfb76c3f10706d3df2a5edbe8dbf420f6fe4c05",
+            "rgb_sha256": "045a7fd737428820cea3d406073cd3f7ff81435d16e05ba3a0fe6b96e37fa3ae"
+          }
+        }
+      ],
+      "center_lon_lat": [
+        -60.62,
+        -34.11
+      ]
+    },
+    {
+      "event": "Riverina",
+      "phase": "fixed_center",
+      "dates": [
+        {
+          "item": "https://earth-search.aws.element84.com/v1/collections/sentinel-2-l2a/items/S2A_55HDC_20240809_1_L2A",
+          "visual": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/55/H/DC/2024/8/S2A_55HDC_20240809_1_L2A/TCI.tif",
+          "catalog_id": "S2A_55HDC_20240809_1_L2A",
+          "time": "2024-08-09",
+          "platform": "sentinel-2a",
+          "rgb_zenith_deg": {
+            "1": 7.80183840309685,
+            "2": 7.82833733869532,
+            "3": 7.86270487932675
+          },
+          "off_nadir": 7.86270487932675,
+          "angle_source": "maximum of granule-mean visible-band viewing zeniths",
+          "orbit": "073",
+          "epsg": 32755,
+          "grid": "MGRS-55HDC",
+          "gsd": 10,
+          "transform": [
+            10,
+            0,
+            399960,
+            0,
+            -10,
+            6300040
+          ],
+          "shape": [
+            10980,
+            10980
+          ],
+          "cloud_percent": 0.004622,
+          "angle_xml": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/55/H/DC/2024/8/S2A_55HDC_20240809_1_L2A/granule_metadata.xml",
+          "scl": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/55/H/DC/2024/8/S2A_55HDC_20240809_1_L2A/SCL.tif",
+          "product_uri": "S2A_MSIL2A_20240809T001111_N0511_R073_T55HDC_20240809T050449.SAFE"
+        },
+        {
+          "item": "https://earth-search.aws.element84.com/v1/collections/sentinel-2-l2a/items/S2A_55HDC_20240819_0_L2A",
+          "visual": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/55/H/DC/2024/8/S2A_55HDC_20240819_0_L2A/TCI.tif",
+          "catalog_id": "S2A_55HDC_20240819_0_L2A",
+          "time": "2024-08-19",
+          "platform": "sentinel-2a",
+          "rgb_zenith_deg": {
+            "1": 7.81731288562272,
+            "2": 7.84400352696749,
+            "3": 7.87834565569306
+          },
+          "off_nadir": 7.87834565569306,
+          "angle_source": "maximum of granule-mean visible-band viewing zeniths",
+          "orbit": "073",
+          "epsg": 32755,
+          "grid": "MGRS-55HDC",
+          "gsd": 10,
+          "transform": [
+            10,
+            0,
+            399960,
+            0,
+            -10,
+            6300040
+          ],
+          "shape": [
+            10980,
+            10980
+          ],
+          "cloud_percent": 0.92243,
+          "angle_xml": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/55/H/DC/2024/8/S2A_55HDC_20240819_0_L2A/granule_metadata.xml",
+          "scl": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/55/H/DC/2024/8/S2A_55HDC_20240819_0_L2A/SCL.tif",
+          "product_uri": "S2A_MSIL2A_20240819T001111_N0511_R073_T55HDC_20240819T042945.SAFE"
+        }
+      ],
+      "windows": [
+        {
+          "scene": "Riverina",
+          "x": 1656,
+          "y": 10212,
+          "valid": [
+            1.0,
+            1.0
+          ],
+          "ties": 188,
+          "status": "native_and_response",
+          "scl_clear": [
+            1.0,
+            1.0
+          ],
+          "old": {
+            "png_sha256": "dce2079572d993bd5cf18b790097b9549abc637f6d2d8c9583739ab6543b5c43",
+            "rgb_sha256": "b84ed89d1c3964a4666a5c2876279f5ff615e135b241bf6520008edb69e1f840"
+          },
+          "new": {
+            "png_sha256": "b9c97a1fcf1722f3d9772212363882b8cbe62e76b4b7cb45e235f0a7738e48c0",
+            "rgb_sha256": "9d9da7eebe6098a97b48b32f62d08cb7c7edb7ed9584351a7e1ca152a7c27253"
+          }
+        }
+      ],
+      "center_lon_lat": [
+        146.12,
+        -34.38
+      ]
+    },
+    {
+      "event": "FreeState",
+      "phase": "fixed_center",
+      "dates": [
+        {
+          "item": "https://earth-search.aws.element84.com/v1/collections/sentinel-2-l2a/items/S2A_35JMK_20240717_0_L2A",
+          "visual": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/35/J/MK/2024/7/S2A_35JMK_20240717_0_L2A/TCI.tif",
+          "catalog_id": "S2A_35JMK_20240717_0_L2A",
+          "time": "2024-07-17",
+          "platform": "sentinel-2a",
+          "rgb_zenith_deg": {
+            "1": 3.99573195804223,
+            "2": 4.07843224270605,
+            "3": 4.17304414001942
+          },
+          "off_nadir": 4.17304414001942,
+          "angle_source": "maximum of granule-mean visible-band viewing zeniths",
+          "orbit": "035",
+          "epsg": 32735,
+          "grid": "MGRS-35JMK",
+          "gsd": 10,
+          "transform": [
+            10,
+            0,
+            399960,
+            0,
+            -10,
+            7000000
+          ],
+          "shape": [
+            10980,
+            10980
+          ],
+          "cloud_percent": 0.016251,
+          "angle_xml": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/35/J/MK/2024/7/S2A_35JMK_20240717_0_L2A/granule_metadata.xml",
+          "scl": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/35/J/MK/2024/7/S2A_35JMK_20240717_0_L2A/SCL.tif",
+          "product_uri": "S2A_MSIL2A_20240717T075611_N0510_R035_T35JMK_20240717T165146.SAFE"
+        },
+        {
+          "item": "https://earth-search.aws.element84.com/v1/collections/sentinel-2-l2a/items/S2A_35JMK_20240806_0_L2A",
+          "visual": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/35/J/MK/2024/8/S2A_35JMK_20240806_0_L2A/TCI.tif",
+          "catalog_id": "S2A_35JMK_20240806_0_L2A",
+          "time": "2024-08-06",
+          "platform": "sentinel-2a",
+          "rgb_zenith_deg": {
+            "1": 4.01606579051468,
+            "2": 4.09563786429882,
+            "3": 4.19642394553417
+          },
+          "off_nadir": 4.19642394553417,
+          "angle_source": "maximum of granule-mean visible-band viewing zeniths",
+          "orbit": "035",
+          "epsg": 32735,
+          "grid": "MGRS-35JMK",
+          "gsd": 10,
+          "transform": [
+            10,
+            0,
+            399960,
+            0,
+            -10,
+            7000000
+          ],
+          "shape": [
+            10980,
+            10980
+          ],
+          "cloud_percent": 0.378512,
+          "angle_xml": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/35/J/MK/2024/8/S2A_35JMK_20240806_0_L2A/granule_metadata.xml",
+          "scl": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/35/J/MK/2024/8/S2A_35JMK_20240806_0_L2A/SCL.tif",
+          "product_uri": "S2A_MSIL2A_20240806T075611_N0511_R035_T35JMK_20240806T120747.SAFE"
+        }
+      ],
+      "windows": [
+        {
+          "scene": "FreeState",
+          "x": 3850,
+          "y": 9920,
+          "valid": [
+            0.9999961853027344,
+            1.0
+          ],
+          "ties": 168,
+          "status": "native_and_response",
+          "scl_clear": [
+            1.0,
+            1.0
+          ],
+          "old": {
+            "png_sha256": "ba1d0d87d8636fe318972d91155bb836553f3cea5b45c1e5bab4c9a26dcb5fd2",
+            "rgb_sha256": "4b921961cda4ad823095382816c14eb5afdac9ba2cb0b0e2ce02b190ffdf5d54"
+          },
+          "new": {
+            "png_sha256": "ba2b129df4340ef7d8bf7e4395105c912f2683330086dd194640e68fc1db6b11",
+            "rgb_sha256": "f986bec2c1960e8de5b76fd945de8bf69474806c327f3d63d1378c02bb2e29cf"
+          }
+        }
+      ],
+      "center_lon_lat": [
+        26.4,
+        -28.04
+      ]
+    }
+  ]
+}

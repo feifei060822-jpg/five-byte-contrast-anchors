@@ -1,0 +1,76 @@
+{
+  "resamples": 10000,
+  "seed": 8147,
+  "cap_bpp": {
+    "FOTBCD": 0.018,
+    "S2-original": 0.012
+  },
+  "files": {
+    "receiver_pairs.csv": {
+      "rows": 288,
+      "bytes": 29881,
+      "sha256": "75cee3f8303d7f58fd20283a4c68ff21cb00215c0e3d6ca88e1ac56b67f1988a"
+    },
+    "sign_pairs.csv": {
+      "rows": 1255,
+      "bytes": 82726,
+      "sha256": "73fa6fef556e069596ac1855279a2b359230297140b702ea0334b2ab853f83af"
+    },
+    "historical_pairs.csv": {
+      "rows": 1615,
+      "bytes": 171360,
+      "sha256": "b429a503739cadbf4a4886805ebcd1d80c98e19058b183786cc0a5514334588b"
+    },
+    "sensitivity_pairs.csv": {
+      "rows": 816,
+      "bytes": 47113,
+      "sha256": "63dec441004548a6ae5ef5d50350ca898e9b7a7967ed28d81bfd508742106f1e"
+    }
+  },
+  "replay_examples": {
+    "FOTBCD": {
+      "scene": "310",
+      "current_sha256": "c224acbcf6529dcd9d23945137d767ba337528ab1ab969bfbb4f352c8aeaa75d",
+      "packet_sha256": "c6f607c591e6f15c020cd152360582dd88f857e212db6b74d5a1c9bf68499a8d",
+      "controlled_epe_px": {
+        "3": 0.3040899668446058,
+        "4": 0.39292840915200794
+      }
+    },
+    "S2-original": {
+      "scene": "3128",
+      "current_sha256": "fd6f16ff03f404f24359bb7e91bd448458a522423b8f476138674e0f7c78feaf",
+      "packet_sha256": "39156fed917592c83da386c60cb4a2f2df1b4dfd4d2d46aba47ea5710dc71adf",
+      "controlled_epe_px": {
+        "3": 0.14563049600222977,
+        "4": 0.2542937640205172
+      }
+    }
+  },
+  "sign_examples": {
+    "FOTBCD": {
+      "scene": "614",
+      "current_sha256": "33ddb71901179cc2aa681c38178db010551f158ae70b3a72ef247b762ecd43f4",
+      "historical_sha256": "c4232997c5b21f8a36aea860edd69dc08200026be13d31f8492ccdcc6b931729",
+      "retained_ties": 10,
+      "mask_sha256": "d288e7ba78d4ff749d3fe5c41c161b1ca54f0a63a3b1f08a4b18e206a2e3b364",
+      "count_table_sha256": "0bc8efed84f825bf626bb29a218fcd557de33506a0b8cc6eac3cc31b43c3af0a"
+    },
+    "S2-original": {
+      "scene": "3836",
+      "current_sha256": "608a0399174d1dd1871abfd1b2618055922a136733a25fdd739cc7a5dfac2633",
+      "historical_sha256": "c78ad15c98c947894dc36c78774d13de122c2d061caf081549dde5b7f67488f1",
+      "retained_ties": 39,
+      "mask_sha256": "38544e59287f0b765af575abdc37aa6ccf9e2f9db4fd6c0a2bbea3119c64c36b",
+      "count_table_sha256": "9520f810ea2c656544379951ff82669ac41eb5b92cf5f8a09284d6b6186a80a1"
+    },
+    "S2-complement": {
+      "scene": "1904",
+      "current_sha256": "2d0e5c883c319544c67bc550c32efb11cc9d2b7e72d13efcb92430abf530c9d5",
+      "historical_sha256": "030abcc8149bcd844eaba3126315beb0c3dd6de6398f4a84acd0890fd16d244f",
+      "retained_ties": 50,
+      "mask_sha256": "bbc9f60f5b7d3f3b9f35c7279e4ed54b5749500e65d27725d250f8300a3f367c",
+      "count_table_sha256": "273692857f88766e71344fbabc479313b2dea7437effc91b7d3f9f9301aa1c14"
+    }
+  }
+}
