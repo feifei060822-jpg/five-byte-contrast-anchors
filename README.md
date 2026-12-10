@@ -1,6 +1,9 @@
 # Five-byte native-contrast anchors
 
-Code and replication data for *Low-Rate Co-Registration of Bitemporal Remote Sensing Images Using Five-Byte Native-Contrast Anchors* by Yifei Long, Tingxuan Zhou and Jingmin Luan.
+Code and replication data for *Low-Rate Co-Registration of Bitemporal Remote Sensing Images Using Five-Byte Native-Contrast Anchors*.
+
+**Repository team**  
+Yifei Long, Tingxuan Zhou and Jingmin Luan.
 
 The sender transmits a low-rate WebP preview plus selected measurements from the full-resolution optical image. Both endpoints derive the same coordinate dictionary from the decoded preview. Each five-byte record carries a one-byte site index and 32 native contrast signs. The receiver compares the signs against its archive and refines an affine sampling map at subpixel precision.
 
